@@ -29,12 +29,13 @@ accessModel:
   public: false
   label: Unknown
   confidence: low
+  probe_state: covered
   source:
   - authentication
   - rate-limits
   - security
   - sandbox
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/microsoft-net.png
 
@@ -224,6 +225,18 @@ common:
     description: Container support with official .NET Docker images and multi-stage build templates.
   - name: Entity Framework Core
     description: Object-relational mapping for database access with support for SQL Server, PostgreSQL, SQLite, and more.
+- type: UsageTerms
+  url: terms/microsoft-net-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/microsoft-net-privacy-policy.yml
+- type: DeprecationSchedule
+  url: deprecation/microsoft-net-deprecation-policy.yml
+- type: Attestations
+  url: compliance/microsoft-net-compliance.yml
+- type: Eligibility
+  url: eligibility/microsoft-net-eligibility.yml
+- type: DataLicense
+  url: data-license/microsoft-net-data-license.yml
 
 apis:
 - aid: microsoft-net:dotnet-api
@@ -410,7 +423,15 @@ x-correction-request:
     is the Microsoft Learn server shared across Microsoft product profiles, not a .NET-specific server. The PR is a LintLang (Hermes Labs) automated
     contribution with no affiliation to Microsoft.'
 x-enrichment:
-  date: '2026-11-05'
-  status: enriched
+  date: '2026-11-12'
+  status: nochange
   artifacts_added: 0
   pass: local-v6
+x-coverage:
+  state: covered
+  reason: covered
+  detail: Re-profile of an already enriched NuGet/.NET record; NuGet rate-limit page re-read and plans/rate-limits repaired to schema.
+  evidence:
+  - url: https://learn.microsoft.com/en-us/nuget/api/rate-limits
+    status: 200
+  checked: '2026-11-12'

@@ -11,6 +11,12 @@ artifacts:
   capabilities/microsoft-net-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/microsoft-net-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -47,6 +53,9 @@ artifacts:
   collections/microsoft-net.postman_collection.json:
     method: derived
     evidence: openapi/microsoft-net
+  compliance/microsoft-net-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   conformance/microsoft-net-conformance.yml:
     method: searched
     evidence: declared in the artifact
@@ -56,8 +65,17 @@ artifacts:
   conventions/microsoft-net-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/microsoft-net-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/microsoft-net-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  deprecation/microsoft-net-deprecation-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/microsoft-net-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/microsoft-net-problem-types.yml:
     method: derived
@@ -89,7 +107,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -155,6 +173,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/microsoft-net-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -203,6 +224,9 @@ artifacts:
   plans/microsoft-net-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/microsoft-net-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/microsoft-net-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -236,6 +260,9 @@ artifacts:
   skills/microsoft-net-publish-and-unpublish-a-package.md:
     method: unknown
     evidence: no authorship recorded
+  terms/microsoft-net-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   vendors/microsoft-net-vendors.yml:
     method: unknown
     evidence: no authorship recorded
